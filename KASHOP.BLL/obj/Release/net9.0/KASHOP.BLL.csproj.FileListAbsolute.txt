@@ -1,0 +1,16 @@
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/bin/Release/net9.0/KASHOP.BLL.deps.json
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/bin/Release/net9.0/KASHOP.BLL.dll
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/bin/Release/net9.0/KASHOP.BLL.pdb
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/bin/Release/net9.0/KASHOP.DAL.dll
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/bin/Release/net9.0/KASHOP.DAL.pdb
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.csproj.AssemblyReference.cache
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.AssemblyInfoInputs.cache
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.AssemblyInfo.cs
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.csproj.CoreCompileInputs.cache
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.sourcelink.json
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.csproj.Up2Date
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.dll
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/refint/KASHOP.BLL.dll
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/KASHOP.BLL.pdb
+/Users/tasneemalatrash/Desktop/KASHOP/KASHOP.BLL/obj/Release/net9.0/ref/KASHOP.BLL.dll
